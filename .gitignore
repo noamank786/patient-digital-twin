@@ -1,0 +1,42 @@
+# Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# Test artifacts
+test_pdt.db
+.pytest_cache/
+*.log
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Data (never commit the real dataset)
+data/healthcare_dataset.csv
+data/*.csv
+!data/samples/*.csv
+uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,51 @@
+Name,Age,Gender,Blood Type,Medical Condition,Date of Admission,Doctor,Hospital,Insurance Provider,Billing Amount,Room Number,Admission Type,Discharge Date,Medication,Test Results
+Alice Johnson,45,Female,A+,Hypertension,2022-03-15,Dr. Sarah Lee,Green Valley Medical Center,Blue Cross,15234.50,101,Elective,2022-03-22,Lisinopril,Normal
+Bob Martinez,62,Male,O-,Diabetes,2022-04-01,Dr. James Patel,Sunrise General Hospital,Aetna,23456.75,205,Emergency,2022-04-10,Metformin,Abnormal
+Carol White,38,Female,B+,Asthma,2022-04-18,Dr. Emily Chen,Green Valley Medical Center,United Health,9876.00,312,Elective,2022-04-21,Albuterol,Normal
+David Brown,55,Male,AB+,Arthritis,2022-05-02,Dr. Michael Ross,City Central Hospital,Cigna,18543.25,408,Urgent,2022-05-08,Ibuprofen,Inconclusive
+Emma Davis,29,Female,A-,Obesity,2022-05-20,Dr. Sarah Lee,Sunrise General Hospital,Blue Cross,11200.00,115,Elective,2022-05-25,Orlistat,Normal
+Frank Wilson,71,Male,O+,Hypertension,2022-06-05,Dr. James Patel,Green Valley Medical Center,Medicare,27890.50,220,Emergency,2022-06-15,Amlodipine,Abnormal
+Grace Miller,48,Female,B-,Diabetes,2022-06-22,Dr. Emily Chen,City Central Hospital,Medicaid,14320.75,305,Urgent,2022-06-29,Insulin,Normal
+Henry Taylor,34,Male,A+,Asthma,2022-07-10,Dr. Michael Ross,Sunrise General Hospital,Aetna,8765.00,412,Elective,2022-07-14,Albuterol,Normal
+Iris Anderson,60,Female,O-,Cancer,2022-07-28,Dr. Sarah Lee,Green Valley Medical Center,United Health,45678.25,502,Emergency,2022-08-20,Paclitaxel,Abnormal
+Jack Thomas,43,Male,AB-,Obesity,2022-08-05,Dr. James Patel,City Central Hospital,Blue Cross,13450.00,208,Elective,2022-08-10,Metformin,Normal
+Karen Jackson,52,Female,A+,Hypertension,2022-08-25,Dr. Emily Chen,Sunrise General Hospital,Cigna,16789.50,318,Urgent,2022-09-02,Atenolol,Normal
+Liam Garcia,67,Male,B+,Arthritis,2022-09-12,Dr. Michael Ross,Green Valley Medical Center,Medicare,21456.00,425,Emergency,2022-09-22,Naproxen,Abnormal
+Maria Rodriguez,41,Female,O+,Diabetes,2022-09-30,Dr. Sarah Lee,City Central Hospital,Aetna,19876.25,105,Elective,2022-10-07,Metformin,Normal
+Noah Williams,28,Male,A-,Asthma,2022-10-15,Dr. James Patel,Sunrise General Hospital,United Health,7654.00,215,Urgent,2022-10-18,Montelukast,Normal
+Olivia Brown,73,Female,AB+,Cancer,2022-10-28,Dr. Emily Chen,Green Valley Medical Center,Medicaid,52341.75,508,Emergency,2022-11-30,Doxorubicin,Abnormal
+Paul Martinez,36,Male,O-,Hypertension,2022-11-05,Dr. Michael Ross,City Central Hospital,Blue Cross,12345.00,322,Elective,2022-11-10,Losartan,Normal
+Quinn Johnson,58,Female,A+,Obesity,2022-11-20,Dr. Sarah Lee,Sunrise General Hospital,Cigna,17890.50,428,Urgent,2022-11-27,Phentermine,Inconclusive
+Ryan Davis,49,Male,B-,Diabetes,2022-12-08,Dr. James Patel,Green Valley Medical Center,Medicare,25678.00,112,Emergency,2022-12-18,Glipizide,Abnormal
+Sophia Wilson,32,Female,A+,Asthma,2022-12-22,Dr. Emily Chen,City Central Hospital,Aetna,9234.25,225,Elective,2022-12-26,Budesonide,Normal
+Thomas Miller,65,Male,O+,Arthritis,2023-01-08,Dr. Michael Ross,Sunrise General Hospital,United Health,22345.75,332,Urgent,2023-01-15,Celecoxib,Abnormal
+Uma Taylor,44,Female,AB-,Cancer,2023-01-25,Dr. Sarah Lee,Green Valley Medical Center,Blue Cross,61234.00,515,Emergency,2023-03-05,Tamoxifen,Abnormal
+Victor Anderson,57,Male,B+,Hypertension,2023-02-10,Dr. James Patel,City Central Hospital,Cigna,14567.50,118,Elective,2023-02-17,Verapamil,Normal
+Wendy Thomas,69,Female,O-,Diabetes,2023-02-28,Dr. Emily Chen,Sunrise General Hospital,Medicare,31456.25,232,Emergency,2023-03-12,Empagliflozin,Abnormal
+Xavier Jackson,31,Male,A+,Obesity,2023-03-15,Dr. Michael Ross,Green Valley Medical Center,Medicaid,10234.00,335,Elective,2023-03-20,Liraglutide,Normal
+Yolanda Garcia,54,Female,A-,Asthma,2023-03-28,Dr. Sarah Lee,City Central Hospital,Aetna,11567.75,122,Urgent,2023-04-03,Fluticasone,Normal
+Zachary Rodriguez,78,Male,B+,Cancer,2023-04-12,Dr. James Patel,Sunrise General Hospital,United Health,72345.50,522,Emergency,2023-06-01,Vincristine,Abnormal
+Alice Johnson,46,Female,A+,Hypertension,2023-04-25,Dr. Emily Chen,Green Valley Medical Center,Blue Cross,16234.00,101,Elective,2023-05-02,Lisinopril,Normal
+Bob Martinez,63,Male,O-,Diabetes,2023-05-10,Dr. Michael Ross,City Central Hospital,Aetna,28456.75,205,Emergency,2023-05-20,Metformin,Abnormal
+Carol White,39,Female,B+,Asthma,2023-05-25,Dr. Sarah Lee,Sunrise General Hospital,United Health,10234.00,312,Urgent,2023-05-29,Albuterol,Normal
+David Brown,56,Male,AB+,Arthritis,2023-06-08,Dr. James Patel,Green Valley Medical Center,Cigna,19567.25,408,Elective,2023-06-15,Meloxicam,Normal
+Emma Davis,30,Female,A-,Obesity,2023-06-22,Dr. Emily Chen,City Central Hospital,Blue Cross,12890.00,115,Urgent,2023-06-27,Orlistat,Inconclusive
+Frank Wilson,72,Male,O+,Hypertension,2023-07-05,Dr. Michael Ross,Sunrise General Hospital,Medicare,29456.50,220,Emergency,2023-07-18,Amlodipine,Abnormal
+Grace Miller,49,Female,B-,Diabetes,2023-07-20,Dr. Sarah Lee,Green Valley Medical Center,Medicaid,15678.75,305,Elective,2023-07-26,Insulin,Normal
+Henry Taylor,35,Male,A+,Asthma,2023-08-02,Dr. James Patel,City Central Hospital,Aetna,9123.00,412,Urgent,2023-08-06,Salmeterol,Normal
+Iris Anderson,61,Female,O-,Cancer,2023-08-18,Dr. Emily Chen,Sunrise General Hospital,United Health,67890.25,502,Emergency,2023-10-10,Paclitaxel,Abnormal
+Jack Thomas,44,Male,AB-,Obesity,2023-09-01,Dr. Michael Ross,Green Valley Medical Center,Blue Cross,14234.00,208,Elective,2023-09-06,Semaglutide,Normal
+Karen Jackson,53,Female,A+,Hypertension,2023-09-18,Dr. Sarah Lee,City Central Hospital,Cigna,17890.50,318,Emergency,2023-09-27,Hydrochlorothiazide,Normal
+Liam Garcia,68,Male,B+,Arthritis,2023-10-03,Dr. James Patel,Sunrise General Hospital,Medicare,23456.00,425,Urgent,2023-10-12,Naproxen,Abnormal
+Maria Rodriguez,42,Female,O+,Diabetes,2023-10-20,Dr. Emily Chen,Green Valley Medical Center,Aetna,21234.25,105,Emergency,2023-10-30,Sitagliptin,Abnormal
+Noah Williams,29,Male,A-,Asthma,2023-11-05,Dr. Michael Ross,City Central Hospital,United Health,8432.00,215,Elective,2023-11-09,Montelukast,Normal
+Olivia Brown,74,Female,AB+,Cancer,2023-11-22,Dr. Sarah Lee,Sunrise General Hospital,Medicaid,58345.75,508,Emergency,2024-01-05,Carboplatin,Abnormal
+Paul Martinez,37,Male,O-,Hypertension,2023-12-08,Dr. James Patel,Green Valley Medical Center,Blue Cross,13234.00,322,Urgent,2023-12-13,Lisinopril,Normal
+Quinn Johnson,59,Female,A+,Obesity,2023-12-22,Dr. Emily Chen,City Central Hospital,Cigna,18765.50,428,Elective,2023-12-28,Orlistat,Inconclusive
+Ryan Davis,50,Male,B-,Diabetes,2024-01-08,Dr. Michael Ross,Sunrise General Hospital,Medicare,27890.00,112,Emergency,2024-01-20,Canagliflozin,Abnormal
+Sophia Wilson,33,Female,A+,Asthma,2024-01-25,Dr. Sarah Lee,Green Valley Medical Center,Aetna,10123.25,225,Elective,2024-01-29,Budesonide,Normal
+Thomas Miller,66,Male,O+,Arthritis,2024-02-10,Dr. James Patel,City Central Hospital,United Health,24567.75,332,Urgent,2024-02-18,Celecoxib,Normal
+Uma Taylor,45,Female,AB-,Cancer,2024-02-28,Dr. Emily Chen,Sunrise General Hospital,Blue Cross,71234.00,515,Emergency,2024-04-15,Tamoxifen,Abnormal
+Victor Anderson,58,Male,B+,Hypertension,2024-03-15,Dr. Michael Ross,Green Valley Medical Center,Cigna,15678.50,118,Elective,2024-03-22,Amlodipine,Normal
+Wendy Thomas,70,Female,O-,Diabetes,2024-04-01,Dr. Sarah Lee,City Central Hospital,Medicare,33456.25,232,Emergency,2024-04-14,Empagliflozin,Abnormal
+Xavier Jackson,32,Male,A+,Obesity,2024-04-20,Dr. James Patel,Sunrise General Hospital,Medicaid,11345.00,335,Urgent,2024-04-25,Liraglutide,Normal
